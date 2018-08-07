@@ -13,8 +13,9 @@
 * [Neutral Mobs](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Mobs:-Neutral)
 * [Passive Mobs](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Mobs:-Passive)
 
-**Building**
+**Building and Items**
 * [Building Materials](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Building-Materials)
+* [Items](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Items)
 
 **Misc**
 * [Recipes](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Recipes)
