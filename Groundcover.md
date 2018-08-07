@@ -14,3 +14,4 @@ From left to right: oak, birch, spruce, jungle, acacia, dark oak, willow, mangro
 Rocks are found in all biomes and come with all stone types, including mossy cobblestone, sandstone, and red sandstone. They are found at all y-levels and are more common in caves. Sandstone rocks are found on beaches and deserts, red sandstone rocks are found in mesas. Rocks can be crafted into their respective stone block.
 
 ![Groundcover2](https://i.imgur.com/1G8blmb.png)
+From left to right: stone, cobblestone, mossy cobblestone, andesite, granite, diorite, sandstone, red sandstone, bones
