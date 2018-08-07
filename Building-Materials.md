@@ -11,4 +11,4 @@ I always wanted a cross between cobblestone and stone bricks, so I added this in
 ### Cracked Sand
 Cracked sand is a cross between sand and sandstone. It generates in deserts on the surface. Red cracked sand is found in mesas. They can be quite hard to spot since they're the same color as the sand.
 
-![Cracked Sand](https://i.imgur.com/n6iAekq.png?2) ![Red Cracked Sand](https://i.imgur.com/qfRmPRt.png?2)
+![Cracked Sand](https://i.imgur.com/n6iAekq.png?2)
