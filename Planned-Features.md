@@ -52,6 +52,7 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 ### Building Materials
 * Thatch, crafting from sugarcane
 * Spike blocks, damage entities that walk over. Come in poison and burning variants
+* Stuff from my old mods (chimneys, more lighting options, sentry defensive blocks)
 
 ### Food
 * Sushi
