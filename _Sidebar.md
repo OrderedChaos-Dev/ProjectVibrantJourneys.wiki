@@ -16,6 +16,7 @@
 **Building and Items**
 * [Building Materials](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Building-Materials)
 * [Items](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Items)
+* [Food](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Food)
 
 **Misc**
 * [Recipes](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Recipes)
