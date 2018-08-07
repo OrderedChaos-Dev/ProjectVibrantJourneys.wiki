@@ -17,4 +17,5 @@
 * [Building Materials](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Building-Materials)
 
 **Misc**
-* [Building Materials](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Configuration)
+* [Recipes](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Recipes)
+* [Configuration](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Configuration)
