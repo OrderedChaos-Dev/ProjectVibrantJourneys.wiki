@@ -2,7 +2,7 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 
 ### Environment
 * New groundcover type for small flowers
-* Wild wheat spawns in prairies as a method of obtaining wheat
+* ~~Wild wheat spawns in prairies as a method of obtaining wheat~~ **IMPLEMENTED**
 * Cattails spawn along freshwater sources
 * Algae spawn in any source of freshwater
 * New type of fungus that grows on trees (polypores I think they're called)
