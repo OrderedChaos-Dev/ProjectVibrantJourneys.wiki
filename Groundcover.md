@@ -10,8 +10,10 @@ Fallen leaves and twigs are found in biomes where trees are found, and come in a
 ![Groundcover1](https://i.imgur.com/NC0Giwp.png)
 From left to right: oak, birch, spruce, jungle, acacia, dark oak, willow, mangrove, palm, redwood, dead.
 
-## Rocks
+## Rocks and bones
 Rocks are found in all biomes and come with all stone types, including mossy cobblestone, sandstone, and red sandstone. They are found at all y-levels and are more common in caves. Sandstone rocks are found on beaches and deserts, red sandstone rocks are found in mesas. Rocks can be crafted into their respective stone block.
+
+Bones are found where rocks are found, but are less common. They can be crafted into bones. Bones can also be found in the Nether.
 
 ![Groundcover2](https://i.imgur.com/1G8blmb.png)
 From left to right: stone, cobblestone, mossy cobblestone, andesite, granite, diorite, sandstone, red sandstone, bones
