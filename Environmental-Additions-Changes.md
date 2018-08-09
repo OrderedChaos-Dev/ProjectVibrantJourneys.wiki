@@ -3,7 +3,7 @@
 * Squids will now only spawn in ocean biomes.
 
 # Additions
-* Fallen leaves, rocks, and bones are found in the overworld. See the Groundcover page on the sidebar for more details!
+* Fallen leaves, rocks, twigs, and bones are found in the overworld. See the Groundcover page on the sidebar for more details!
 * Bushes generate in plains and prairies
 ![Bush](https://i.imgur.com/J8IK1Ej.png)
 * Cobwebs generate under leaves
