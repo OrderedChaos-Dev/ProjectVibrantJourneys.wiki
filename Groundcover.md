@@ -6,7 +6,7 @@ Groundcover is a new type of block added that includes fallen leaves, twigs, roc
 Twigs, rocks, and bones have 5 models that are randomly selected when they are placed. Right click the block to cycle through each model.
 
 ## Fallen Leaves and Twigs
-Fallen leaves and twigs are found in biomes where trees are found, and come in all tree types. Fallen leaves has an extra "dead" type found in mesas. These leaves will match the color of its respective tree's leaves in the biome it is placed it. They are found where their respective tree type is found, e.g. jungle twigs are only found where jungle trees are found. Twigs can be crafted into a stick.
+Fallen leaves and twigs are found in biomes where trees are found, and come in all tree types. Fallen leaves has an extra "dead" type found in mesas. These leaves will match the color of its respective tree's leaves in the biome it is placed in. They are found where their respective tree type is found, e.g. jungle twigs are only found where jungle trees are found. Twigs can be crafted into a stick.
 ![Groundcover1](https://i.imgur.com/NC0Giwp.png)
 From left to right: oak, birch, spruce, jungle, acacia, dark oak, willow, mangrove, palm, redwood, dead.
 
