@@ -22,3 +22,4 @@
 * [Recipes](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Recipes)
 * [Configuration](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Configuration)
 * [Planned Features](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Planned-Features)
+* [Mod Compatibility - Biomes O' Plenty](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Mod-Compatibility---Biomes-O'-Plenty)
