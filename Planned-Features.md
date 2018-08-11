@@ -14,11 +14,14 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 * Broken portals found underground
 * Abandoned farms found in plains and prairies
 * Ruined graveyards found in plains and prairies
+* New Groundcover: seashells
+* Baobab trees in savannahs
 
 ### Mobs: Aggressive
 * Piranhas
 * Maws, aquatic monsters that sit on the ocean floor
 * Goons, spawn silverfish and flies when in combat
+* The Bloated, zombie that explodes on death, leaving behind an angry skeleton and some silverfish
 * Banshees, new ghost type found in snowy biomes
 * The Leviathan, massive boss monster found in the ocean deep
 * Scorchers, lava worms in the Nether
@@ -53,6 +56,7 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 * Thatch, crafting from sugarcane
 * Spike blocks, damage entities that walk over. Come in poison and burning variants
 * Stuff from my old mods (chimneys, more lighting options, sentry defensive blocks)
+* Chimneys
 
 ### Food
 * Sushi
@@ -62,3 +66,6 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 
 ### Mechanics
 * Exorcism, a process that releases a ghosts grip on the Overworld and allows it to pass peacefully. Gives treasure as a reward
+
+## Compatibility
+* Compatibility for Traverse
