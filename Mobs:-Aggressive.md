@@ -8,6 +8,10 @@ Shades are similar to ghosts, but will not disappear when exposed to light. They
 Skeletal knights are like skeletons, except they spawn with a stone sword. They are the Overworld's version of wither skeletons, without the wither effect. They drop 0-2 bones when killed, and may rarely drop their sword. They make the early game FAR tougher, since they have a sword and move at the pace of skeletons.
 ![Skeletal Knight](https://i.imgur.com/7TSdEvf.png)
 
-### Ice cubes
+### Ice Cube
 Ice cubes are frozen slimes that spawn in snowy biomes. They come in 3 sizes, and (you guessed it) will split into smaller slimes when killed. They drop 0-2 snowballs and 0-1 ice blocks.
 ![Ice Cubes](https://i.imgur.com/6UdEfc1.png)
+
+### Goon
+Every played The Binding of Isaac? Goons are based off of the Drowned Hives. When in combat, goons will stay away from the player and vomit silverfish every few seconds. The silverfish automatically target the player and will die after a few seconds if not killed. Each goon can only vomit up to 4-6 silverfish. Once this limit is reached, the goon will chase the player and deal contact damage until killed.
+![Goon](https://i.imgur.com/dr89Emb.png)
