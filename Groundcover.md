@@ -1,4 +1,4 @@
-Groundcover is a new type of block added that includes fallen leaves, twigs, rocks, and bones, and decorates every biome to give the world an enhanced look. Groundcover is treated like tall grass: blocks can be placed over it and it will disappear when the block underneath is destroyed. The only way to obtain the block itself is to break it by hand.
+Groundcover is a new type of block added that includes fallen leaves, twigs, rocks, and bones, and decorates every biome to give the world an enhanced look. Groundcover is treated like tall grass: blocks can be placed over it and it will disappear when the block underneath is destroyed. The only way to obtain the block itself is to break it by hand. Fallen leaves, however, require shears to be picked up.
 
 ![Groundcover](https://i.imgur.com/coRt5Y2.png)
 
