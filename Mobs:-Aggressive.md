@@ -13,5 +13,5 @@ Ice cubes are frozen slimes that spawn in snowy biomes. They come in 3 sizes, an
 ![Ice Cubes](https://i.imgur.com/6UdEfc1.png)
 
 ### Goon
-Ever played The Binding of Isaac? Goons are based off of the Drowned Hives. When in combat, goons will stay away from the player and vomit silverfish every few seconds. The silverfish automatically target the player and will die after a few seconds if not killed. Each goon can only vomit up to 4-6 silverfish. Once this limit is reached, the goon will chase the player and deal contact damage until killed.
+Goons are based off of the Drowned Hives from The Binding of Isaac. When in combat, goons will stay away from the player and vomit silverfish every few seconds. The silverfish automatically target the player and will die after a few seconds if not killed. Each goon can only vomit up to 4-6 silverfish. Once this limit is reached, the goon will chase the player and deal contact damage until killed.
 ![Goon](https://i.imgur.com/dr89Emb.png)
