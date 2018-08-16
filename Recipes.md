@@ -21,5 +21,11 @@ You should already know how to craft stuff like doors and boats. Check the Minec
 ### Cracked Coconut
 ![Cracked Coconut](https://i.imgur.com/s7I38WE.jpg)
 
+### Mystical Grill
+![Mystical Grill](https://i.imgur.com/ikNAl87.jpg)
+
+### Unstable Essence
+![Unstable Essence](https://i.imgur.com/mo9NINI.jpg)
+
 ### Potion of Invisibility (brewed with spectral wrappings and awkward potions)
 ![Potion of Invisibility](https://i.imgur.com/k1iThx0.jpg)
