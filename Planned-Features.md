@@ -2,7 +2,6 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 
 ### Environment
 * New groundcover type for small flowers
-* ~~Wild wheat spawns in prairies as a method of obtaining wheat~~ **IMPLEMENTED**
 * Cattails spawn along freshwater sources
 * Algae spawn in any source of freshwater
 * New type of fungus that grows on trees (polypores I think they're called)
@@ -20,7 +19,6 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 ### Mobs: Aggressive
 * Piranhas
 * Maws, aquatic monsters that sit on the ocean floor
-* Goons, spawn silverfish and flies when in combat
 * The Bloated, zombie that explodes on death, leaving behind an angry skeleton and some silverfish
 * Banshees, new ghost type found in snowy biomes
 * The Leviathan, massive boss monster found in the ocean deep
