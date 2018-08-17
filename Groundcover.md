@@ -13,7 +13,7 @@ From left to right: oak, birch, spruce, jungle, acacia, dark oak, willow, mangro
 ## Rocks and bones
 Rocks are found in all biomes and come with all stone types, including mossy cobblestone, sandstone, and red sandstone. They are found at all y-levels and are more common in caves. Sandstone rocks are found on beaches and deserts, red sandstone rocks are found in mesas. Rocks can be crafted into their respective stone block.
 
-Bones are found where rocks are found, but are less common. They can be crafted into bones. Bones can also be found in the Nether.
+Bones are found where rocks are found, but are less common. They can be crafted into bones. Bones can also be found in the Nether and in dungeons.
 
 ![Groundcover2](https://i.imgur.com/1G8blmb.png)
 From left to right: stone, cobblestone, mossy cobblestone, andesite, granite, diorite, sandstone, red sandstone, bones
