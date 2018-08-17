@@ -5,7 +5,7 @@ This mod provides more building materials for you to use!
 ![Woods](https://i.imgur.com/Apo3pjW.png?1)
 
 ### Cobblestone Bricks
-I always wanted a cross between cobblestone and stone bricks, so I added this in. Cobblestone brick is crafted with cobblestone and can be made into slabs and stairs.
+I always wanted a cross between cobblestone and stone bricks, so I added this in. Cobblestone brick is crafted with cobblestone and can be made into slabs and stairs. Cobblestone bricks can also be found in dungeons.
 ![Cobblestone Bricks](https://i.imgur.com/vYbARoz.png?1)
 
 ### Cracked Sand
