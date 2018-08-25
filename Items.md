@@ -11,3 +11,6 @@ Dropped by goons. Can be crafted into unstable essences or brewed into poison po
 
 ### Unstable Essence ![Unstable Essence](https://i.imgur.com/vai9qvV.png)
 Crafted from spectral wrappings, goon bile, and blaze powder. Used in mystical grills to cook mystical foods.
+
+### Wax ![Wax](https://i.imgur.com/TGgfT70.png)
+Crafting from palm leaves (palm wax, hehe). Used to craft candles!
