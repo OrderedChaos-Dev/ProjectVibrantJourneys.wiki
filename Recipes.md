@@ -4,3 +4,6 @@ Here's a bunch of pics of mod's recipes. Please use something like NEI to view r
 ![Stick](https://i.imgur.com/Aa6Od1Um.jpg)![Bones](https://i.imgur.com/kwlhgRem.jpg)
 ![Slimeball](https://i.imgur.com/eDCQ46om.jpg)![Cracked Coconut](https://i.imgur.com/s7I38WEm.jpg)
 ![Mystical Grill](https://i.imgur.com/ikNAl87m.jpg)![Unstable Essence](https://i.imgur.com/mo9NINIm.jpg)
+[Imgur](https://i.imgur.com/BrSpxHxm.jpg)
+[Imgur](https://i.imgur.com/GBSqwggm.jpg)
+[Imgur](https://i.imgur.com/VTtnadxm.jpg)
