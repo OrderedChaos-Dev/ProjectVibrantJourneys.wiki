@@ -13,8 +13,6 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 * Broken portals found underground
 * Abandoned farms found in plains and prairies
 * Ruined graveyards found in plains and prairies
-* New Groundcover: seashells
-* Baobab trees in savannahs
 
 ### Mobs: Aggressive
 * Piranhas
@@ -53,8 +51,6 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 ### Building Materials
 * Thatch, crafting from sugarcane
 * Spike blocks, damage entities that walk over. Come in poison and burning variants
-* Stuff from my old mods (chimneys, more lighting options, sentry defensive blocks)
-* Chimneys
 
 ### Food
 * Sushi
