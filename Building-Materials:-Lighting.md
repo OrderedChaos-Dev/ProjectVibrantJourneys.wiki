@@ -3,7 +3,7 @@ Ever got sick of torches? Want more options? Project: Vibrant Journeys got you c
 ### Campfire
 Crafted with twigs and rocks, the campfire is an ever-burning block that takes in sticks and twigs and a fuel source and will cook food!
 
-![Campfire](https://i.imgur.com/zAaCg5E.png)
+![Campfire](https://i.imgur.com/Za5rcHe.png)
 
 ### Candles
 Crafted with wax, string, and an iron ingot. A small light source, but a nice addition to your home!
