@@ -15,6 +15,9 @@ Rocks are found in all biomes and come with all stone types, including mossy cob
 
 Bones are found where rocks are found, but are less common. They can be crafted into bones. Bones can also be found in the Nether and in dungeons.
 
+![Groundcover2](https://i.imgur.com/1G8blmb.png)
+From left to right: stone, cobblestone, mossy cobblestone, andesite, granite, diorite, sandstone, red sandstone, bones
+
 ## Seashells
 Seashells are found along beaches and can be crafted into prismarine shards. 
 ![Seashells](https://i.imgur.com/63QO7XK.png)
@@ -23,5 +26,3 @@ Seashells are found along beaches and can be crafted into prismarine shards.
 Pinecones are found...where pinecones should be found. Any coniferous forest. That includes taigas and redwoods, as well as those from other mods.
 ![Pinecone](https://i.imgur.com/T0m42cI.png)
 
-![Groundcover2](https://i.imgur.com/1G8blmb.png)
-From left to right: stone, cobblestone, mossy cobblestone, andesite, granite, diorite, sandstone, red sandstone, bones
