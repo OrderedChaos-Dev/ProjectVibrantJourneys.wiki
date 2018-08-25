@@ -6,6 +6,8 @@ Shades are similar to ghosts, but will not disappear when exposed to light. They
 
 ### Skeletal Knight
 Skeletal knights are like skeletons, except they spawn with a stone sword. They are the Overworld's version of wither skeletons, without the wither effect. They drop 0-2 bones when killed, and may rarely drop their sword. They make the early game FAR tougher, since they have a sword and move at the pace of skeletons.
+
+Also, they may carry a big sword, but they'd prefer to not burn in sunlight than kill you in most situation.
 ![Skeletal Knight](https://i.imgur.com/7TSdEvf.png)
 
 ### Ice Cube
