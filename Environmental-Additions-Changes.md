@@ -3,7 +3,7 @@
 * Squids will now only spawn in ocean biomes.
 
 # Additions
-* Fallen leaves, rocks, twigs, and bones are found in the overworld. See the Groundcover page on the sidebar for more details!
+* Fallen leaves, rocks, twigs, bones, seashells, and pinecones are found in the overworld. See the Groundcover page on the sidebar for more details!
 * Bushes generate in plains and prairies
 ![Bush](https://i.imgur.com/J8IK1Ej.png)
 * Cobwebs generate under leaves
@@ -11,5 +11,6 @@
 * New trees added! Check out the sidebar for more info
 * New biomes added! Check out the sidebar for more info
 * Wild wheat is a new plant that grows in prairies. These plants drop one wheat and some seeds. Besides villages, these are the only source of wheat seeds.
+* Other decorative plants are found in both the overworld and the nether.
 * Fallen trees are found in nearly every biome. The type of wood depends on which biome it is in (e.g. fallen oak trees are only found where oak trees are found)
 ![Fallen Tree](https://i.imgur.com/xDFb1fV.png)
