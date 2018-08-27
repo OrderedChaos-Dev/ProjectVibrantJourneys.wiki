@@ -1,7 +1,7 @@
 Ever got sick of torches? Want more options? Project: Vibrant Journeys got you covered.
 
 ### Campfire
-Crafted with twigs and rocks, the campfire is an ever-burning block that takes in sticks and twigs and a fuel source and will cook food!
+Crafted with twigs and rocks, the campfire is an ever-burning block that takes in sticks and twigs as a fuel source and will cook food!
 
 ![Campfire](https://i.imgur.com/Za5rcHe.png)
 
