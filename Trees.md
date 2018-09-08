@@ -1,4 +1,4 @@
-Project: Vibrant Journeys adds 4 new tree types. All tree types come with their own log, leaves, sapling, planks, stairs, slabs, fences, fence gates, doors, boats, buttons, pressure plates, and trapdoors.
+Project: Vibrant Journeys adds 10 new trees. All tree types come with their own log, leaves, sapling, planks, stairs, slabs, fences, fence gates, doors, boats, buttons, pressure plates, and trapdoors.
 
 ### Willow
 Willow trees are found in the willow swamp biome with vines covering them.
