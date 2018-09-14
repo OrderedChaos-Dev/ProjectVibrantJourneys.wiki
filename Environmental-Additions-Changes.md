@@ -1,5 +1,7 @@
 # Changes
 * Wheat seeds no longer drop from tall grass. It ain't that easy anymore! Find wild wheat growing in prairies for your seeds!
+* Tall grass sometimes generates as short grass, which has 7 different models. (i.e. added 7 new grasses)
+* Rivers generate with a lot more grass, because it makes sense.
 * Squids will now only spawn in ocean biomes.
 
 # Additions
