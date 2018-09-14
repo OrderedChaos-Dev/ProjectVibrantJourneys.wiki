@@ -3,6 +3,7 @@
 * Tall grass sometimes generates as short grass, which has 7 different models. (i.e. added 7 new grasses)
 * Rivers generate with a lot more grass, because it makes sense.
 * Squids will now only spawn in ocean biomes.
+* Caves in certain biomes generate in different types. See the caves section at the sidebar.
 
 # Additions
 * Fallen leaves, rocks, twigs, bones, seashells, and pinecones are found in the overworld. See the Groundcover page on the sidebar for more details!
