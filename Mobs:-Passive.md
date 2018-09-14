@@ -1,7 +1,7 @@
 Here is a list of passive mobs that can be found around the world.
 
 ### Snail
-Snails spawn in all biomes where freshwater can be found. They drop 0-1 slime droplets when killed.
+Snails spawn in all biomes where freshwater can be found. They drop 1-2 slime droplets when killed.
 ![Snails](https://i.imgur.com/U42hJLf.png)
 
 ### Fly
@@ -16,4 +16,6 @@ Fireflies spawn at night and in dark areas. Like flies, they can get stuck and d
 
 ![Fireflies](https://i.imgur.com/02TIaiD.png)
 
-They are rendered so that they are always bright.
+### Small Spider
+These cute guys spawn everywhere.
+![Smol](https://i.imgur.com/kw4xn3e.png)
