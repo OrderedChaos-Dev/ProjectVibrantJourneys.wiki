@@ -9,7 +9,7 @@ Mangrove trees are found in swamps and jungles. Their roots grow out of the wate
 ![Mangrove](https://i.imgur.com/QYWEsY6.png)
 
 ## Palm
-Palm trees bring you one step closer to tropical paradise and are found on beaches and rarely in jungles (wherever there is sand). Coconuts can sometimes be found growing on palm trees. Palm saplings can be grown on sand.
+Palm trees bring you one step closer to tropical paradise and are found on beaches and rarely in jungles (wherever there is sand). Coconuts can sometimes be found growing on palm trees. Palm saplings can be grown on sand. You can throw coconuts to split them in half.
 ![Palm](https://i.imgur.com/YCw2QAM.png)
 
 ## Coast Redwood
@@ -26,7 +26,7 @@ Fir trees are large trees found in boreal forests
 
 ## Pine
 Pine trees are smaller trees found in boreal forests.
-![Pine](https://i.imgur.com/UMQEB2j.png)
+![Pine](https://i.imgur.com/GOhTts3.png)
 
 ## Aspen
 Aspen trees are found in aspen groves and resemble the Pando aspen colony, which is the world's largest and oldest living organism!
