@@ -2,13 +2,9 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 
 ### Environment
 * New groundcover type for small flowers
-* Cattails spawn along freshwater sources
 * Algae spawn in any source of freshwater
-* New type of fungus that grows on trees (polypores I think they're called)
-* Small cacti in deserts
 * Cave lichens
 * Sundew plants
-* Desert oases with palm trees? (maybe not)
 * Hot springs in taigas
 * Broken portals found underground
 * Abandoned farms found in plains and prairies
@@ -23,7 +19,6 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 * Scorchers, lava worms in the Nether
 
 ### Mobs: Neutral
-* Grizzly bears
 * Black bears
 * Imps, Nether demons that drop treasure
 * Lavawalkers, humanoid Nether creatures that hunt Scorchers
@@ -56,7 +51,6 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 * Sushi
 * Rice (grown as a crop)
 * Shrimp
-* Tree fungus soup
 
 ### Mechanics
 * Exorcism, a process that releases a ghosts grip on the Overworld and allows it to pass peacefully. Gives treasure as a reward
