@@ -13,7 +13,9 @@
 * Lily pads generate in lakes and rivers
 * New trees added! Check out the sidebar for more info
 * New biomes added! Check out the sidebar for more info
+* New types of stone added (e.g. basalt, marble, etc)
 * Wild wheat is a new plant that grows in prairies. These plants drop one wheat and some seeds. Besides villages, these are the only source of wheat seeds.
+* Other crops can also be found in the wild!
 * Other decorative plants are found in both the overworld and the nether.
 * Fallen trees are found in nearly every biome. The type of wood depends on which biome it is in (e.g. fallen oak trees are only found where oak trees are found)
 ![Fallen Tree](https://i.imgur.com/xDFb1fV.png)
