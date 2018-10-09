@@ -1,7 +1,7 @@
 Here is a list of passive mobs that can be found around the world.
 
 ### Snail
-Snails spawn in all biomes where freshwater can be found. They drop 1-2 slime droplets when killed.
+Snails spawn in all biomes where freshwater can be found. They drop 0-1 slime droplets when killed.
 ![Snails](https://i.imgur.com/U42hJLf.png)
 
 ### Fly
