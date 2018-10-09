@@ -40,8 +40,9 @@ Maples come in red and orange varieties and bring color to the aspen grove.
 Baobabs are massive trees found only in savannah biomes.
 ![Baobab](https://i.imgur.com/BBkl5qP.png)
 
-Here is an image showcasing some of the wood types. Buttons, pressure plates, and trapdoors are unavailable until the mod updates to 1.13 due to crafting recipe issues in 1.12.
-![Woods](https://i.imgur.com/Apo3pjW.png)
+## Cottonwood
+Cottonwood trees are large trees found in plains and prairies. Great for tree houses.
+![Cottonwood](https://i.imgur.com/g2prHyj.png)
 
 Mangrove and palm trees in a jungle biome
 ![Jungle](https://i.imgur.com/PayQZLT.png)
