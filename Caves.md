@@ -11,6 +11,7 @@ Desert caves generate with sandstone all the way down to bedrock.
 ### Frozen Caves
 Caves in snow biomes have just become far more dangerous! If you're exploring a frozen ravine, try not to slip on the packed ice. It's a long way down...
 ![frozen caves](https://i.imgur.com/3Z3GChS.png)
+Also comes with icicles!
 
 ### Overgrown Caves
 Caves in jungles and swamps generate with vines creeping along the walls and hanging from the ceiling.
