@@ -4,6 +4,11 @@ Project: Vibrant Journeys also adds in some new plants! Plants are purely for de
 Tall grass gets boring sometimes, because they all look the same. Short grass is a new type of grass that replaces some tall grass and has 7 different models.
 ![grass](https://i.imgur.com/ou7Gf6P.png)
 
+### Wild Crops
+Wheat, carrot, potato, and beetroot can be found in the wild! Wheat is found in prairies and no longer drops seeds from tall grass! Carrots are found in cold biomes, potatoes are found in plains, and beetroots are found in some foresty biomes.
+
+![yum](https://i.imgur.com/g6u4OYn.png)
+
 ### Frost Lotus
 The frost lotus is a blue flower found in snowy biomes.
 ![Frost Lotus](https://i.imgur.com/xv9r9TF.png)
