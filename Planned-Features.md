@@ -10,6 +10,10 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 * Abandoned farms found in plains and prairies
 * Ruined graveyards found in plains and prairies
 
+### Biomes/Trees
+* One of the next major updates will be a massive biome and tree update
+
+Most mob development is on hold right now
 ### Mobs: Aggressive
 * Piranhas
 * Maws, aquatic monsters that sit on the ocean floor
@@ -56,4 +60,4 @@ Here is the mega list of planned features and ideas I came up with. If you have 
 * Exorcism, a process that releases a ghosts grip on the Overworld and allows it to pass peacefully. Gives treasure as a reward
 
 ## Compatibility
-* Compatibility for Traverse
+* None right now
