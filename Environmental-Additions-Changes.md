@@ -11,6 +11,7 @@
 ![Bush](https://i.imgur.com/J8IK1Ej.png)
 * Cobwebs generate under leaves
 * Lily pads generate in lakes and rivers
+* Mud generate in swamps
 * New trees added! Check out the sidebar for more info
 * New biomes added! Check out the sidebar for more info
 * New types of stone added (e.g. basalt, marble, etc)
