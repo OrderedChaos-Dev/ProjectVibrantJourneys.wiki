@@ -44,5 +44,6 @@ Baobabs are massive trees found only in savannah biomes.
 Cottonwood trees are large trees found in plains and prairies. Great for tree houses.
 ![Cottonwood](https://i.imgur.com/g2prHyj.png)
 
-Mangrove and palm trees in a jungle biome
-![Jungle](https://i.imgur.com/PayQZLT.png)
+## Juniper
+Juniper trees are founds in mesa biomes and have berries in their leaves. Right click the leaf block to get the berries!
+![Juniper](https://i.imgur.com/FRH29l7.png)
