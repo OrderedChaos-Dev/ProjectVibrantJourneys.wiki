@@ -24,6 +24,18 @@ The boreal forest is home to fir, pine, and spruce trees. It is a cold, but lush
 The snowy boreal forest is the icy cold variant of the boreal forest. It is, in my opinion, one of the most beautiful biomes.
 ![Snowy Boreal Forest](https://i.imgur.com/HiDO8uy.png)
 
+## Alpine Heights
+Basically a boreal forest but much higher. It's nearly flat at the top.
+![Alpine Heights](https://i.imgur.com/Ztbe64u.png)
+
 ## Aspen Grove
 The aspen grove is my version of an autumn forest. Aspen and maple trees, along with the occasional oak, populate the land.
 ![Aspen Grove](https://i.imgur.com/AdWgdTP.png)
+
+## Baobab Fields
+The baobab fields is a rare biome that is basically a savanna full of baobab trees.
+![Baobab Fields](https://i.imgur.com/RwwSO9j.png)
+
+## Overgrown Spires
+The overgrown spires is a lush biome with rocky spires that reach upwards. Great for getting lost in.
+![Overgrown Spires](https://i.imgur.com/b1FcDll.png)
