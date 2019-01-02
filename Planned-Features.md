@@ -1,5 +1,36 @@
 Here is the mega list of planned features and ideas I came up with. If you have any suggestions, feel free to submit it under the issues tab with the prefix "SUGGESTION: " in the title. Note that some of these cannot be done until Forge for 1.13 is available.
+This section will be updated once in a while to show the progress of the next major update as well:
 
+**1.6.0 Update** Will be released maybe late Jan/early Feb  
+New critter - starfish **finished**  
+New animal - coyote **finished**  
+New animal - wildebeest **not yet started**  
+New animal - zebra **not yet started**  
+New End mob - watcher **finished**  
+New friendly mob - scarecrow **not yet started**  
+New swamp plants - sundew, thorn bush **not yet started**  
+New jungle plants - orchids **not yet started**  
+New cave fungus - fluoropore (glowing shelf fungus) **not yet started**  
+New beach plants - beach grass, sea oats **not yet started**  
+New groundcover - flower patch **not yet started**  
+More villages - beach, prairie **finished**  
+New ocean ore - aquamarine **not yet started**  
+New flower forest tree - cherry blossom **not yet started**  
+New nether plant - witherweed **not yet started**  
+New nether liquid - hellblood **not yet started**  
+New river mob - clams **not yet started**  
+New plains structure - abandoned graveyard **not yet started**  
+New prairie structure - abandoned farm **not yet started**  
+New taiga structure - hot springs **not yet started**  
+New ice plains mob - banshee **not yet started**  
+New animal - duck **not yet started**  
+New mesa mob - clay golem **not yet started**  
+New forest structure - ruins **not yet started**  
+New end plant - void grass **not yet started**  
+New desert plant - prickly pear **not yet started**  
+This list is not final and does not include smaller changes  
+
+----------------------------------
 ### Environment
 * New groundcover type for small flowers
 * Algae spawn in any source of freshwater
