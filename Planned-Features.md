@@ -10,14 +10,15 @@ New End mob - watcher **finished**
 New friendly mob - scarecrow **not yet started**  
 New swamp plants - sundew, thorn bush **not yet started**  
 New jungle plants - orchids **not yet started**  
-New cave fungus - fluoropore (glowing shelf fungus) **not yet started**  
-New beach plants - beach grass, sea oats **not yet started**  
+New cave fungus - fluoropore (glowing shelf fungus) **finished**  
+New beach plants - beach grass, sea oats **in progress**  
 New groundcover - flower patch **not yet started**  
 More villages - beach, prairie **finished**  
 New ocean ore - aquamarine **not yet started**  
 New flower forest tree - cherry blossom **not yet started**  
-New nether plant - witherweed **not yet started**  
+New nether plants - witherweed, blaze pod, cinderbloom **in progress**  
 New nether liquid - hellblood **not yet started**  
+New nether mobs - flaming spitter, the damned **not yet started**  
 New river mob - clams **not yet started**  
 New plains structure - abandoned graveyard **not yet started**  
 New prairie structure - abandoned farm **not yet started**  
@@ -26,7 +27,7 @@ New ice plains mob - banshee **not yet started**
 New animal - duck **not yet started**  
 New mesa mob - clay golem **not yet started**  
 New forest structure - ruins **not yet started**  
-New end plant - void grass **not yet started**  
+New end plant - void grass **finished**  
 New desert plant - prickly pear **not yet started**  
 This list is not final and does not include smaller changes  
 
