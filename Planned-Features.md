@@ -11,7 +11,7 @@ New friendly mob - scarecrow **not yet started**
 New swamp plants - sundew, thorn bush **not yet started**  
 New jungle plants - orchids **not yet started**  
 New cave fungus - fluoropore (glowing shelf fungus) **finished**  
-New beach plants - beach grass, sea oats **in progress**  
+New beach plants - beach grass, sea oats **finished**  
 New groundcover - flower patch **not yet started**  
 More villages - beach, prairie **finished**  
 New ocean ore - aquamarine **not yet started**  
