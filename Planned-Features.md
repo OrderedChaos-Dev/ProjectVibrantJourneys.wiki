@@ -29,7 +29,7 @@ New mesa mob - clay golem **not yet started**
 New forest structure - ruins **not yet started**  
 New end plant - void grass **finished**  
 New desert plant - prickly pear **not yet started**  
-New stone - gneiss *in progress**  
+New stone - gneiss **in progress**  
 This list is not final and does not include smaller changes  
 
 ----------------------------------
