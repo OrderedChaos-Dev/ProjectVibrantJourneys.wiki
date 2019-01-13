@@ -15,7 +15,7 @@ New beach plants - beach grass, sea oats **finished**
 New groundcover - flower patch **finished**  
 More villages - beach, prairie **finished**  
 New ocean ore - aquamarine **in progress**  
-New trees - cherry blossom, jacaranda **almost done**  
+New trees - cherry blossom, jacaranda **finished**  
 New nether plants - witherweed, blaze pod, cinderbloom **in progress**  
 New nether liquid - hellblood **not yet started**  
 New nether mobs - flaming spitter, the damned **not yet started**  
@@ -30,6 +30,7 @@ New forest structure - ruins **not yet started**
 New end plant - void grass **finished**  
 New desert plant - prickly pear **not yet started**  
 New stone - gneiss **in progress**  
+Puddles! **finished**
 This list is not final and does not include smaller changes  
 
 ----------------------------------
