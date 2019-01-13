@@ -30,7 +30,7 @@ New forest structure - ruins **not yet started**
 New end plant - void grass **finished**  
 New desert plant - prickly pear **not yet started**  
 New stone - gneiss **in progress**  
-Puddles! **finished**
+Puddles! **finished**  
 This list is not final and does not include smaller changes  
 
 ----------------------------------
