@@ -4,8 +4,8 @@ This section will be updated once in a while to show the progress of the next ma
 **1.6.0 Update** Will be released maybe late Jan/early Feb  
 New critter - starfish **finished**  
 New animal - coyote **finished**  
-New animal - wildebeest **not yet started**  
-New animal - zebra **not yet started**  
+~~New animal - wildebeest **not yet started** ~~ maybe for some other time  
+~~New animal - zebra **not yet started**  ~~
 New End mob - watcher **finished**  
 New friendly mob - scarecrow **not yet started**  
 New swamp plants - sundew, thorn bush **in progress**  
