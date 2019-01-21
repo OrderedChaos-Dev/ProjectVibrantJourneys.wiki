@@ -3,9 +3,7 @@ This section will be updated once in a while to show the progress of the next ma
 
 **1.6.0 Update** Will be released maybe late Jan/early Feb  
 New critter - starfish **finished**  
-New animal - coyote **finished**  
-~~New animal - wildebeest **not yet started**~~ maybe for some other time  
-~~New animal - zebra **not yet started**~~  
+New animal - coyote **finished**   
 New End mob - watcher **finished**  
 New friendly mob - scarecrow **not yet started**  
 New swamp plants - sundew, thorn bush **in progress**  
@@ -16,8 +14,7 @@ New groundcover - flower patch **finished**
 More villages - beach, prairie **finished**  
 New ocean ore - aquamarine **in progress**  
 New trees - cherry blossom, jacaranda **finished**  
-New nether plants - witherweed, blaze pod, cinderbloom **in progress**  
-New nether liquid - hellblood **not yet started**  
+New nether plants - witherweed **finished**  
 New nether mobs - flaming spitter, the damned **not yet started**  
 New river mob - clams **not yet started**  
 New plains structure - abandoned graveyard **not yet started**  
