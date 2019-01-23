@@ -5,17 +5,21 @@ This section will be updated once in a while to show the progress of the next ma
 New critter - starfish **finished**  
 New animal - coyote **finished**   
 New End mob - watcher **finished**  
-New friendly mob - scarecrow **not yet started**  
 New swamp plants - sundew, thorn bush **in progress**  
-New jungle plants - orchids **not yet started**  
+New jungle plants - epiphytic fern **not yet started**  
 New cave fungus - fluoropore (glowing shelf fungus) **finished**  
 New beach plants - beach grass, sea oats **finished**  
 New groundcover - flower patch **finished**  
 More villages - beach, prairie **finished**  
-New ocean ore - aquamarine **in progress**  
 New trees - cherry blossom, jacaranda **finished**  
 New nether plants - witherweed **finished**  
-New nether mobs - flaming spitter, the damned **not yet started**  
+New biome - blossoming fields **finished**  
+
+This list is not final and does not include smaller changes  
+
+1.7.0
+New friendly mob - scarecrow **not yet started**  
+New ocean ore - aquamarine **in progress**  
 New river mob - clams **not yet started**  
 New plains structure - abandoned graveyard **not yet started**  
 New prairie structure - abandoned farm **not yet started**  
@@ -27,8 +31,7 @@ New forest structure - ruins **not yet started**
 New end plant - void grass **finished**  
 New desert plant - prickly pear **not yet started**  
 New stone - gneiss **in progress**  
-Puddles! **finished**  
-This list is not final and does not include smaller changes  
+New nether mobs - flaming spitter, the damned **not yet started**  
 
 NOTE: at one point there will be large changes to the biomes. Redwoods will merge with the vanilla "redwoods", boreal forest will merge with the taiga, willow swamps will merge with regular swamps. Aspen grove, prairie, overgrown spires, and the upcoming blossoming fields will remain as the only "unique" biomes. 
 
