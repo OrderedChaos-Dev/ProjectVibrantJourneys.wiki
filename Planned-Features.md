@@ -30,6 +30,9 @@ New stone - gneiss **in progress**
 Puddles! **finished**  
 This list is not final and does not include smaller changes  
 
+NOTE: at one point there will be large changes to the biomes. Redwoods will merge with the vanilla "redwoods", boreal forest will merge with the taiga, willow swamps will merge with regular swamps. Aspen grove, prairie, overgrown spires, and the upcoming blossoming fields will remain as the only "unique" biomes. 
+
+
 ----------------------------------
 ### Environment
 * New groundcover type for small flowers
