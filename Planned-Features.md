@@ -9,6 +9,8 @@ New swamp plants - sundew, thorn bush **in progress**
 New jungle plants - epiphytic fern **not yet started**  
 New cave fungus - fluoropore (glowing shelf fungus) **finished**  
 New beach plants - beach grass, sea oats **finished**  
+New end plant - void grass **finished**  
+New ice plains mob - banshee **finished**  
 New groundcover - flower patch **finished**  
 More villages - beach, prairie **finished**  
 New trees - cherry blossom, jacaranda **finished**  
@@ -17,18 +19,16 @@ New biome - blossoming fields **finished**
 
 This list is not final and does not include smaller changes  
 
-1.7.0
+1.7.0 - or maybe 1.6.0
 New friendly mob - scarecrow **not yet started**  
 New ocean ore - aquamarine **in progress**  
 New river mob - clams **not yet started**  
 New plains structure - abandoned graveyard **not yet started**  
 New prairie structure - abandoned farm **not yet started**  
 New taiga structure - hot springs **not yet started**  
-New ice plains mob - banshee **not yet started**  
 New animal - duck **not yet started**  
 New mesa mob - clay golem **not yet started**  
 New forest structure - ruins **not yet started**  
-New end plant - void grass **finished**  
 New desert plant - prickly pear **not yet started**  
 New stone - gneiss **in progress**  
 New nether mobs - flaming spitter, the damned **not yet started**  
