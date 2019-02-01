@@ -16,6 +16,8 @@ More villages - beach, prairie **finished**
 New trees - cherry blossom, jacaranda **finished**  
 New nether plants - witherweed **finished**  
 New biome - blossoming fields **finished**  
+New prairie/plains structure - abandoned farm **finished**  
+New forest structure - ruins **not yet started**  
 
 This list is not final and does not include smaller changes  
 
@@ -24,10 +26,8 @@ New friendly mob - scarecrow **not yet started**
 New ocean ore - aquamarine **in progress**  
 New river mob - clams **not yet started**  
 New plains structure - abandoned graveyard **not yet started**  
-New prairie structure - abandoned farm **not yet started**  
 New taiga structure - hot springs **not yet started**  
 New mesa mob - clay golem **not yet started**  
-New forest structure - ruins **not yet started**  
 New desert plant - prickly pear **not yet started**  
 New stone - gneiss **in progress**  
 New nether mobs - flaming spitter, the damned **not yet started**  
