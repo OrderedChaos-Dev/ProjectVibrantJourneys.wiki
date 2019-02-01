@@ -5,8 +5,8 @@ This section will be updated once in a while to show the progress of the next ma
 New critter - starfish **finished**  
 New animal - coyote **finished**   
 New End mob - watcher **finished**  
-New swamp plants - sundew, thorn bush **in progress**  
-New jungle plants - epiphytic fern **not yet started**  
+New animal - duck **in progress**  
+New swamp plants - sundew **finished**   
 New cave fungus - fluoropore (glowing shelf fungus) **finished**  
 New beach plants - beach grass, sea oats **finished**  
 New end plant - void grass **finished**  
@@ -26,7 +26,6 @@ New river mob - clams **not yet started**
 New plains structure - abandoned graveyard **not yet started**  
 New prairie structure - abandoned farm **not yet started**  
 New taiga structure - hot springs **not yet started**  
-New animal - duck **not yet started**  
 New mesa mob - clay golem **not yet started**  
 New forest structure - ruins **not yet started**  
 New desert plant - prickly pear **not yet started**  
