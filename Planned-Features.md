@@ -54,12 +54,10 @@ Most mob development is on hold right now
 * Piranhas
 * Maws, aquatic monsters that sit on the ocean floor
 * The Bloated, zombie that explodes on death, leaving behind an angry skeleton and some silverfish
-* Banshees, new ghost type found in snowy biomes
 * The Leviathan, massive boss monster found in the ocean deep
 * Scorchers, lava worms in the Nether
 
 ### Mobs: Neutral
-* Black bears
 * Imps, Nether demons that drop treasure
 * Lavawalkers, humanoid Nether creatures that hunt Scorchers
 * Dryads, forest protectors
@@ -73,7 +71,6 @@ Most mob development is on hold right now
 * Scorpions
 * Bees
 * Worms
-* Ducks
 * Frogs
 * Stingrays (aka sea flap flaps)
 * Drifters, End creatures that float in the sky
