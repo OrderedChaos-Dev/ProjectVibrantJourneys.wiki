@@ -19,8 +19,6 @@
 **Building and Items**
 * [Building Materials](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Building-Materials)
 * [Building Materials: Stone](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Building-Materials:-Stone)
-* [Building Materials: Chimneys](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Building-Materials:-Chimneys)
-* [Building Materials: Lighting](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Building-Materials:-Lighting)
 * [Items](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Items)
 * [Food](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Food)
 
