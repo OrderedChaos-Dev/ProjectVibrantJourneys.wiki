@@ -10,6 +10,7 @@
 * [Nether Plants](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Nether-Plants)
 * [End Plants](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/End-Plants)
 * [Caves](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Caves)
+* [Structures](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Structures)
 
 **Mobs**
 
