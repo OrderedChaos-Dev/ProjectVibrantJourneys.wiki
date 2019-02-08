@@ -19,3 +19,15 @@ Fireflies spawn at night and in dark areas. Like flies, they can get stuck and d
 ### Small Spider
 These cute guys spawn everywhere.
 ![Smol](https://i.imgur.com/kw4xn3e.png)
+
+### Clam
+Clams are found in any sources of freshwater and drop themselves when killed. They can be cooked in a furnace!
+![clam](https://i.imgur.com/JDb3kP3.png)
+
+### Starfish
+Starfish are found in oceans and on beaches
+![Starfish](https://i.imgur.com/g9tFSPZ.png)
+
+### Duck
+Ducks are found in freshwater biomes and drop 1 raw duck and 0-2 feathers when killed. Unlike their chicken cousins, they do not drop eggs.
+![Duck](https://i.imgur.com/P2X83N4.png)
