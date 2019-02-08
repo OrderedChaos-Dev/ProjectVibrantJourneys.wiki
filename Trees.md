@@ -1,4 +1,4 @@
-Project: Vibrant Journeys adds 10 new trees. All tree types come with their own log, leaves, sapling, planks, stairs, slabs, fences, fence gates, doors, boats, buttons, pressure plates, and trapdoors.
+Project: Vibrant Journeys adds in a bunch of new trees. All tree types come with their own log, leaves, sapling, planks, stairs, slabs, fences, fence gates, doors, boats, buttons, pressure plates, and trapdoors.
 
 ### Willow
 Willow trees are found in the willow swamp biome with vines covering them.
@@ -42,8 +42,16 @@ Baobabs are massive trees found only in savannah biomes.
 
 ## Cottonwood
 Cottonwood trees are large trees found in plains and prairies. Great for tree houses.
-![Cottonwood](https://i.imgur.com/g2prHyj.png)
+![Cottonwood](https://i.imgur.com/CwKKcSw.png)
 
 ## Juniper
 Juniper trees are founds in mesa biomes and have berries in their leaves. Right click the leaf block to get the berries!
 ![Juniper](https://i.imgur.com/FRH29l7.png)
+
+## Cherry Blossom
+Cherry blossoms are found in flower forests or blossoming fields and come in either white or pink!
+![Cherry Blossom](https://i.imgur.com/J3xMlM3.png)
+
+## Jacaranda
+Jacaranda trees are found in jungles, blossoming fields, or flower forests.
+![Jacaranda](https://i.imgur.com/wVwdp8v.png)
