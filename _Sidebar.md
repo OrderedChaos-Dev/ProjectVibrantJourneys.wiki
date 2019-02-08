@@ -8,6 +8,7 @@
 * [Biomes](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Biomes)
 * [Overworld Plants](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Overworld-Plants)
 * [Nether Plants](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Nether-Plants)
+* [End Plants](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/End-Plants)
 * [Caves](https://github.com/mc-jt9/ProjectVibrantJourneys/wiki/Caves)
 
 **Mobs**
