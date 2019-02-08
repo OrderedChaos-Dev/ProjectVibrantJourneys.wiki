@@ -17,3 +17,7 @@ Ice cubes are frozen slimes that spawn in snowy biomes. They come in 3 sizes, an
 ### Goon
 Goons are based off of the Drowned Hives from The Binding of Isaac. When in combat, goons will stay away from the player and vomit silverfish every few seconds. The silverfish automatically target the player and will die after a few seconds if not killed. Each goon can only vomit up to 4-6 silverfish. Once this limit is reached, the goon will chase the player and deal contact damage until killed. Goons drop 0-1 goon bile and 0-2 rotten flesh when killed. Goon bile can be brewed into poison potions or used to craft unstable essences.
 ![Goon](https://i.imgur.com/dr89Emb.png)
+
+### Banshee
+Banshees are shades that spawn in snowy biomes and will inflict a slow effect on attack.
+![Banshee](https://i.imgur.com/jrKHE0B.png)
