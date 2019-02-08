@@ -33,11 +33,19 @@ The mod adds 3 new mushrooms that are purely aesthetic and do nothing else.
 Found in deserts. They don't hurt.
 ![cactus](https://i.imgur.com/SpZUHUI.png)
 
-### Shelf Fungus
+### Polypore
 Often found on fallen trees, but can also be found on the sides of (living) trees
 ![Shelf Fungus](https://i.imgur.com/PXFQcSj.png)
 
-### Chickweed, clover patch, and crabgrass
+### Sundew
+Sundews are found in swamps and kill flies
+![Sundew](https://i.imgur.com/ry2M6jq.png)
+
+### Beach Grass and Sea Oats
+These plants bring life to beaches!
+![Beach plants](https://i.imgur.com/JO98WmN.png)
+
+### Chickweed, Clover Patch, and Crabgrass
 These are new weeds that are found pretty much everywhere.
 ![weed1](https://i.imgur.com/mac3PJd.png)
 ![weed3](https://i.imgur.com/BUkIvc2.png)
