@@ -1,4 +1,4 @@
-Groundcover is a new type of block added that includes fallen leaves, twigs, rocks, bones, seashells, and pinecones, and decorates every biome to give the world an enhanced look. Groundcover is treated like tall grass: blocks can be placed over it and it will disappear when the block underneath is destroyed or the groundcover itself is broken. The only way to obtain the block itself is to right click it while sneaking. Fallen leaves, however, require shears to be picked up.
+Groundcover is a new type of block added that includes fallen leaves, twigs, rocks, bones, seashells, and pinecones, and more, and decorates every biome to give the world an enhanced look. Groundcover is treated like tall grass: blocks can be placed over it and it will disappear when the block underneath is destroyed or the groundcover itself is broken. The only way to obtain the block itself is to right click it while sneaking. Fallen leaves, however, require shears to be picked up.
 
 ![Groundcover](https://i.imgur.com/coRt5Y2.png)
 
@@ -26,3 +26,6 @@ Seashells are found along beaches and can be crafted into prismarine shards.
 Pinecones are found...where pinecones should be found. Any coniferous forest. That includes taigas and redwoods, as well as those from other mods.
 ![Pinecone](https://i.imgur.com/T0m42cI.png)
 
+## Flower Patch
+These are found all over the place and come in some pretty colors!
+![Flower Patch](https://i.imgur.com/HKTnGUd.png)
