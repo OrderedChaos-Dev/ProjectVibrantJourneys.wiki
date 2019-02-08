@@ -9,4 +9,4 @@ Here is a list of food and their stats.
 * ![Duck](https://i.imgur.com/jbVSVmy.png) **Cooked Duck** Restores 6 hunger points
 * ![Squid](https://i.imgur.com/p0lkqjZ.png) **Cooked Squid** Squids now drop food! Restores 7 hunger points
 * ![Steamed Clam Meat](https://i.imgur.com/1kVVIrP.png) **Steamed Clam Meat** Restores 6 hunger points
-* ![Clam Chowder](https://i.imgur.com/A1aepXn.png) **Clam Chowder* Restores 10 hunger points
+* ![Clam Chowder](https://i.imgur.com/A1aepXn.png) **Clam Chowder** Restores 10 hunger points
