@@ -10,6 +10,7 @@
 * Bushes generate in plains and prairies
 ![Bush](https://i.imgur.com/J8IK1Ej.png)
 * Cobwebs generate under leaves
+* Boulders generate around the world
 * Lily pads generate in lakes and rivers
 * Mud generates in swamps
 * New trees added! Check out the sidebar for more info
