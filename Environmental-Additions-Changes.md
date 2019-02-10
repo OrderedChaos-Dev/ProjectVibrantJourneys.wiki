@@ -4,6 +4,7 @@
 * Rivers generate with a lot more grass, because it makes sense.
 * Squids will now only spawn in ocean biomes.
 * Caves in certain biomes generate in different types. See the caves section at the sidebar.
+* Water lakes in plains and deserts have been decreased by about 85%
 
 # Additions
 * Fallen leaves, rocks, twigs, bones, seashells, and pinecones are found in the overworld. See the Groundcover page on the sidebar for more details!
@@ -19,5 +20,6 @@
 * Wild wheat is a new plant that grows in prairies. These plants drop one wheat and some seeds. Besides villages, these are the only source of wheat seeds.
 * Other crops can also be found in the wild!
 * Other decorative plants are found in both the overworld and the nether.
+* Cave spiders spawn in jungles
 * Fallen trees are found in nearly every biome. The type of wood depends on which biome it is in (e.g. fallen oak trees are only found where oak trees are found)
 ![Fallen Tree](https://i.imgur.com/xDFb1fV.png)
