@@ -21,5 +21,6 @@
 * Other crops can also be found in the wild!
 * Other decorative plants are found in both the overworld and the nether.
 * Cave spiders spawn in jungles
+* Villages can generate on beaches
 * Fallen trees are found in nearly every biome. The type of wood depends on which biome it is in (e.g. fallen oak trees are only found where oak trees are found)
 ![Fallen Tree](https://i.imgur.com/xDFb1fV.png)
