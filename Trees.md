@@ -21,11 +21,11 @@ Sequioa redwoods are much leafier than their coast redwood cousins and are also 
 ![Sequioa](https://i.imgur.com/T1IT1Wm.png)
 
 ## Fir
-Fir trees are large trees found in boreal forests
+Fir trees are large trees found in boreal forests.
 ![Fir](https://i.imgur.com/3tDQmgI.png)
 
 ## Pine
-Pine trees are smaller trees found in boreal forests.
+Pine trees are smaller trees found in boreal forests, taigas, ice plains, and extreme hills.
 ![Pine](https://i.imgur.com/GOhTts3.png)
 
 ## Aspen
