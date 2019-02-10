@@ -41,7 +41,7 @@ Baobabs are massive trees found only in savannah biomes.
 ![Baobab](https://i.imgur.com/BBkl5qP.png)
 
 ## Cottonwood
-Cottonwood trees are large trees found in plains and prairies. Great for tree houses.
+Cottonwood trees are large trees found in prairies. Great for tree houses.
 ![Cottonwood](https://i.imgur.com/CwKKcSw.png)
 
 ## Juniper
