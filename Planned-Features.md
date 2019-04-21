@@ -1,16 +1,6 @@
 Here is the mega list of planned features and ideas I came up with. If you have any suggestions, feel free to submit it under the issues tab with the prefix "SUGGESTION: " in the title. Note that some of these cannot be done until Forge for 1.13 is available.
 This section will be updated once in a while to show the progress of the next major update as well:
 
-1.7.0 - this list is not final
-New friendly mob - scarecrow **not yet started**  
-New ocean ore - aquamarine **in progress**  
-New plains structure - abandoned graveyard **not yet started**  
-New taiga structure - hot springs **not yet started**  
-New mesa mob - clay golem **not yet started**  
-New desert plant - prickly pear **not yet started**  
-New stone - gneiss **in progress**  
-New nether mobs - flaming spitter, the damned **not yet started**  
-
 ----------------------------------
 ### Environment
 * Algae spawn in any source of freshwater
@@ -18,6 +8,7 @@ New nether mobs - flaming spitter, the damned **not yet started**
 * Hot springs in taigas
 * Broken portals found underground
 * Ruined graveyards found in plains and prairies
+* Aquamarine ore
 
 Most mob development is on hold right now
 ### Mobs: Aggressive
@@ -26,6 +17,7 @@ Most mob development is on hold right now
 * The Bloated, zombie that explodes on death, leaving behind an angry skeleton and some silverfish
 * The Leviathan, massive boss monster found in the ocean deep
 * Scorchers, lava worms in the Nether
+* Clay golems in mesas
 
 ### Mobs: Neutral
 * Imps, Nether demons that drop treasure
