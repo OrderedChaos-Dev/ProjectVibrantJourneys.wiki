@@ -35,3 +35,7 @@ The overgrown spires is a lush biome with rocky spires that reach upwards. Great
 ## Blossoming Fields
 The blossoming fields is a flat biome with vibrant colors, cherry blossoms, jacarandas, and a wide variety of flowers! Perfect for building a cozy home!
 ![Blossoming Fields](https://i.imgur.com/J3xMlM3.png)
+
+## Baobab Fields (disabled by default)
+The baobab fields is a savannah full of towering baobabs. This biome can be enabled in the config.
+![Baobab Fields](https://i.imgur.com/RwwSO9j.png)
